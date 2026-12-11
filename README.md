@@ -6,6 +6,6 @@ Simone Migliore is Principal Consultant for Italy and Lead AI for Bizzdesign's g
 
 **Areas of expertise:** Enterprise Architecture, Business Process Management, Systems Integration, Artificial Intelligence, Team Leadership.
 
-- LinkedIn: https://www.linkedin.com/in/IL-TUO-URL
-- Website: https://simonemigliore.github.io
+- LinkedIn: [https://www.linkedin.com/in/IL-TUO-URL](https://www.linkedin.com/in/simone-migliore/)
+- Website: [https://github.com/simonemigliore](https://github.com/simonemigliore)
 
