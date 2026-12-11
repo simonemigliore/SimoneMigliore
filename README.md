@@ -18,6 +18,6 @@ Java, JavaScript, REST APIs, JSON, web solutions, cloud platforms and enterprise
 
 ## Find me
 
-- LinkedIn: [https://www.linkedin.com/in/IL-TUO-URL](https://www.linkedin.com/in/simone-migliore/)
-- Website: [https://github.com/simonemigliore](https://github.com/simonemigliore)
+- LinkedIn: https://www.linkedin.com/in/simone-migliore/
+- Website: https://github.com/simonemigliore
 
